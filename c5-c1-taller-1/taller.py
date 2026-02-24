@@ -19,6 +19,4 @@ elif tiene_permiso:
 else: 
     print("es menor de edad, multa")
 
-
-
-
+print ("hola mundo")
