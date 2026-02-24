@@ -20,3 +20,4 @@ else:
     print("es menor de edad, multa")
 
 print ("hola mundo")
+print ("como vas")
